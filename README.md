@@ -29,7 +29,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/你的用户名/anki-word-adder.git
+git clone git@github.com:felixfeng127227/anki_word_adder.git
 cd anki-word-adder
 
 # 安装依赖
